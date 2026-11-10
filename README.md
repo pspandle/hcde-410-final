@@ -1,3 +1,3 @@
 # HCDE 410 Final Project
 
-This project explores how Airbnb nightly prices vary across selected Seattle neighborhoods and how pricing patterns fluctuate throughout the year. Using publicly available data from Inside Airbnb, I will compare neighborhood pricing and explore potential relationships between location, listing characteristics, and price differences.
+This project explores how Airbnb nightly prices differ across selected Seattle neighborhoods and how those differences relate to listing characteristics such as room type and distance from downtown. Using publicly available data from Inside Airbnb, I will compare neighborhood pricing patterns to better understand how location and listing features are associated with price.

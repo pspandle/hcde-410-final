@@ -1,0 +1,4 @@
+data/*
+listings*.csv
+neighbourhoods*
+.ipynb_checkpoints/

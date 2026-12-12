@@ -1,0 +1,13 @@
+neighbourhood_group,room_type,count,median,mean
+Capitol Hill,Entire home/apt,445,255.0,291.73
+Capitol Hill,Private room,97,154.0,173.09
+Central Area,Entire home/apt,459,280.0,311.51
+Central Area,Private room,78,114.5,135.53
+Downtown,Entire home/apt,609,266.0,297.44
+Downtown,Private room,148,267.5,388.24
+Queen Anne,Entire home/apt,446,298.5,395.38
+Queen Anne,Private room,99,76.0,162.31
+Rainier Valley,Entire home/apt,282,233.5,282.18
+Rainier Valley,Private room,96,97.0,139.23
+West Seattle,Entire home/apt,472,248.0,292.84
+West Seattle,Private room,32,125.0,126.75
